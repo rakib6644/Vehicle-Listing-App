@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Honda Civic Sedan 2WD SPORT",
+        "type": "Car",
+        "price": "5850",
+        "image": "https:\/\/vehicle-images.dealerinspire.com\/f57e-110008047\/2HGFE2F5XTH523683\/86db1259faf1a470e89b3c0bae77b9dd.png"
+    },
+    {
+        "name": "BMW M 1000 RR",
+        "type": "Bike",
+        "price": "32500",
+        "image": "https:\/\/www.datocms-assets.com\/119921\/1741943762-best-2025-sportsbikes-01.jpg?auto=format&w=800"
+    },
+    {
+        "name": "Honda Civic Hatchback HYB SPORT",
+        "type": "Car",
+        "price": "45820",
+        "image": "https:\/\/vehicle-images.dealerinspire.com\/d157-110008047\/JHMFL4H83SX000893\/fbc49751bc17b3d816d9d7cfe655956a.jpg"
+    }
+]
